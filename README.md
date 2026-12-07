@@ -82,6 +82,7 @@ python3 2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/rhit-mitaln/leetcode-practice/tree/main/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0258-add-digits) |
 | [0877-stone-game](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0877-stone-game) |
 | [2769-find-the-maximum-achievable-number](https://github.com/rhit-mitaln/leetcode-practice/tree/master/2769-find-the-maximum-achievable-number) |
@@ -145,4 +146,12 @@ python3 2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py
 |  |
 | ------- |
 | [3536-maximum-product-of-two-digits](https://github.com/rhit-mitaln/leetcode-practice/tree/master/3536-maximum-product-of-two-digits) |
+## Binary Search
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
