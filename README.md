@@ -93,6 +93,7 @@ python3 2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0058-length-of-last-word) |
+| [0344-reverse-string](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0344-reverse-string) |
 | [2942-find-words-containing-character](https://github.com/rhit-mitaln/leetcode-practice/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/rhit-mitaln/leetcode-practice/tree/master/3110-score-of-a-string) |
 ## Dynamic Programming
@@ -121,6 +122,7 @@ python3 2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0344-reverse-string) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/rhit-mitaln/leetcode-practice/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Graph Theory
 |  |
