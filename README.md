@@ -156,4 +156,8 @@ python3 2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0069-sqrtx) |
+## Database
+|  |
+| ------- |
+| [1068-product-sales-analysis-i](https://github.com/rhit-mitaln/leetcode-practice/tree/master/1068-product-sales-analysis-i) |
 <!---LeetCode Topics End-->
