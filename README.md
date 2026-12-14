@@ -165,5 +165,6 @@ python3 2351-first-letter-to-appear-twice/2351-first-letter-to-appear-twice.py
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/rhit-mitaln/leetcode-practice/tree/master/0175-combine-two-tables) |
 | [1068-product-sales-analysis-i](https://github.com/rhit-mitaln/leetcode-practice/tree/master/1068-product-sales-analysis-i) |
 <!---LeetCode Topics End-->
