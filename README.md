@@ -5,7 +5,7 @@ My daily data structures & algorithms practice — LeetCode solutions in **Java*
 ## Progress
 
 <!--PROGRESS:START-->
-**21 solved** · 19 Easy · 2 Medium · 0 Hard
+**22 solved** · 20 Easy · 2 Medium · 0 Hard
 <!--PROGRESS:END-->
 
 > Updated automatically from stats.json on every push.
@@ -20,6 +20,7 @@ My daily data structures & algorithms practice — LeetCode solutions in **Java*
 | 21 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/) | Easy | Java |  |
 | 58 | [Length of Last Word](0058-length-of-last-word/) | Easy | Java |  |
 | 69 | [Sqrt(x)](0069-sqrtx/) | Easy | Python |  |
+| 175 | [Combine Two Tables](0175-combine-two-tables/) | Easy | ? |  |
 | 258 | [Add Digits](0258-add-digits/) | Easy | Java |  |
 | 344 | [Reverse String](0344-reverse-string/) | Easy | Python |  |
 | 877 | [Stone Game](0877-stone-game/) | Medium | Java |  |
